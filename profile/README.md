@@ -11,6 +11,7 @@ Klazzmaster is a Minecraft mod and JAR malware scanner paired with public static
 
 | Family | Key Techniques | Repository | Full Write-up |
 | --- | --- | --- | --- |
+| Curium | Fabric mod dropper, Solana memo dead-drop C2, native C++ RAT, Chromium ABE, Exodus stealer | [curium-malware-analysis](https://github.com/klazzmaster/curium-malware-analysis) | [Article](https://klazzmaster.com/blog/curium/) |
 | NetSatan | Fabric mod dropper, custom native unpacker, Windows infostealer, Chromium ABE bypass | [netsatan-malware-analysis](https://github.com/klazzmaster/netsatan-malware-analysis) | [Article](https://klazzmaster.com/blog/netsatan/) |
 | FunRAT | Fabric loader, TON EtherHiding, Discord worm, Java RAT, leaked Spring Boot backend | [funrat-malware-analysis](https://github.com/klazzmaster/funrat-malware-analysis) | [Article](https://klazzmaster.com/blog/funrat/) |
 | SilentNet | Fabric dropper, Polygon C2, Nuitka stealer, Exodus hijack, hidden XMRig miner | [silentnet-malware-analysis](https://github.com/klazzmaster/silentnet-malware-analysis) | [Article](https://klazzmaster.com/blog/silentnet/) |
